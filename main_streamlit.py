@@ -36,8 +36,8 @@ if uploaded_file is not None:
 
     # 분할
     text_split = RecursiveCharacterTextSplitter(
-      chunk_size=100, #각 청크의 최대 길이
-      chunk_overlap=20, #인접한 청크사이의 중복영역, 문장이 끊기는 문제 해결 20글자 겹침
+      chunk_size=500, #각 청크의 최대 길이
+      chunk_overlap=50, #인접한 청크사이의 중복영역, 문장이 끊기는 문제 해결 50글자 겹침
       length_function=len,#청크길이 측정하는 함수
       is_separator_regex=False,#단순한 문자열로 해석
     )
